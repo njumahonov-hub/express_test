@@ -1,0 +1,26 @@
+[
+    {
+        "id": "4d80d9c4-84d3-4bf8-a740-f932633a7bce",
+        "product_name": "laptop",
+        "amount": "15",
+        "price": "$899"
+    },
+    {
+        "id": "a2cd805c-5a15-4053-acc0-161fb2750512",
+        "product_name": "smartwatch",
+        "amount": "30",
+        "price": "$51"
+    },
+    {
+        "id": "72fca01c-affb-4170-befc-a884e9b4a453",
+        "product_name": "headphones",
+        "amount": "30",
+        "price": "$19"
+    },
+    {
+        "id": "2d690bc0-a174-4cb4-a0ad-df0ee553676f",
+        "product_name": "laptop",
+        "amount": "15",
+        "price": "$899"
+    }
+]
